@@ -1,0 +1,40 @@
+.Navsection {
+  background-color: rgb(188, 206, 177);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  padding: 7px 10px;
+
+  h1 {
+    text-decoration: none;
+    color: green;
+    font-size: 50px;
+  }
+
+  .Navlink {
+    display: flex;
+    gap: 6px;
+    margin-right: 30px;
+    justify-content: space-between;
+
+    button {
+      cursor: pointer;
+      background-color: aqua;
+      font-size: 17px;
+      padding: 3px 20px;
+      border-radius: 10px;
+    }
+
+  }
+}
+
+@media (max-width: 768px) {
+      .Navsection .Navlink {
+        display: none;
+      }
+    }

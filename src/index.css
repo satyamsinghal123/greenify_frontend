@@ -1,13 +1,29 @@
-body {
+*{
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+html, body{
+  height: 100%;
+  width: 100%;
 }
+
+@font-face {
+  font-family: secret_Nature;
+  src: url('./Pages/Assets/font/Secret\ Nature.ttf');
+}
+
+@font-face {
+  font-family: ringbell;
+  src: url('./Pages/Assets/font/Ring\ Bells.ttf');
+}
+
+.secret{
+  font-family: secret_Nature;
+}
+
+.ringbell{
+  font-family: ringbell;
+}
+
+
